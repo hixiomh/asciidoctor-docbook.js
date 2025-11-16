@@ -48,13 +48,13 @@
     "bestikk-log": "0.1.0",
     "chai": "^4.2.0",
     "dirty-chai": "^2.0.1",
-    "mocha": "8.1.0",
+    "mocha": "11.7.5",
     "mock-http-server": "^1.4.2",
     "opal-compiler": "^1.0.13",
     "portfinder": "^1.0.26",
     "puppeteer": "^5.1.0",
     "rollup": "^2.58.3",
-    "standard": "^14.3.3"
+    "standard": "^17.1.2"
   },
   "peerDependencies": {
     "@asciidoctor/core": "^2.0.0-rc.1"
